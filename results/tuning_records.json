@@ -1,0 +1,42 @@
+{
+  "70_30_Random Forest": {
+    "best_cross_validation_roc_auc": 0.9808652224330592,
+    "best_parameters": {
+      "learner__n_estimators": 450,
+      "learner__min_samples_leaf": 1,
+      "learner__max_features": 0.5,
+      "learner__max_depth": 12
+    }
+  },
+  "70_30_XGBoost": {
+    "best_cross_validation_roc_auc": 0.9693311195445921,
+    "best_parameters": {
+      "learner__subsample": 0.7,
+      "learner__reg_lambda": 1,
+      "learner__n_estimators": 320,
+      "learner__max_depth": 4,
+      "learner__learning_rate": 0.04,
+      "learner__colsample_bytree": 0.6
+    }
+  },
+  "80_20_Random Forest": {
+    "best_cross_validation_roc_auc": 0.9724999999999999,
+    "best_parameters": {
+      "learner__n_estimators": 450,
+      "learner__min_samples_leaf": 1,
+      "learner__max_features": "sqrt",
+      "learner__max_depth": 8
+    }
+  },
+  "80_20_XGBoost": {
+    "best_cross_validation_roc_auc": 0.9694444444444444,
+    "best_parameters": {
+      "learner__subsample": 1.0,
+      "learner__reg_lambda": 1,
+      "learner__n_estimators": 220,
+      "learner__max_depth": 3,
+      "learner__learning_rate": 0.08,
+      "learner__colsample_bytree": 0.8
+    }
+  }
+}
