@@ -15,8 +15,6 @@ Can a model tell a useful radar echo from a useless one? This project compares R
 | 20% | Random Forest | 92.9% | 0.974 |
 | 20% | XGBoost | 88.6% | 0.943 |
 
-The test sets hold only 71 to 106 signals, so a few signals can move a score by several points.
-
 ## Run it
 
 ```bash
@@ -28,6 +26,17 @@ python classify.py
 ```
 
 The script tunes both models with cross-validation, tests them once on held-out signals and writes everything to `results/`.
+
+## Test it
+
+```bash
+python -m unittest
+```
+
+## Limits
+
+- The test sets hold only 70 and 105 signals, so a few signals can move a score by several points.
+- The step that ranks the measurements has no fixed random seed, so each run gives slightly different scores. A second run moved every "Correct" score by 0 to 2 points. The table shows the saved run.
 
 ## Data
 
