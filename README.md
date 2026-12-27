@@ -1,4 +1,4 @@
-# Ionowarden
+# Ionowarden: radar signal classification on the ionosphere dataset
 
 Can a model tell a useful radar echo from a useless one? This project compares Random Forest and XGBoost on 351 radar signals bounced off the ionosphere.
 
